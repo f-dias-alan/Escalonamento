@@ -1,0 +1,67 @@
+matrícula 20241094040036 · conferência FCD9 · execução 2026-12-17 23:11:11 · host ddeb45d1b4fd · pid 27
+
+Sua carga (quantum do RR = 3, nice da Parte B = 9):
+proc chegada duracao prioridade
+P1         0       4          3
+P2         2       5          4
+P3         3       5          3
+P4         5       6          4
+P5         5       7          2
+
+=== FCFS ===
+Gantt: 0 [P1] 4 [P2] 9 [P3] 14 [P4] 20 [P5] 27
+proc chegada duracao prio  fim retorno espera resposta
+P1         0       4    3    4       4      0        0
+P2         2       5    4    9       7      2        2
+P3         3       5    3   14      11      6        6
+P4         5       6    4   20      15      9        9
+P5         5       7    2   27      22     15       15
+médias: retorno 11.80  espera 6.40  resposta 6.40  trocas de contexto 4
+
+=== SJF ===
+Gantt: 0 [P1] 4 [P2] 9 [P3] 14 [P4] 20 [P5] 27
+proc chegada duracao prio  fim retorno espera resposta
+P1         0       4    3    4       4      0        0
+P2         2       5    4    9       7      2        2
+P3         3       5    3   14      11      6        6
+P4         5       6    4   20      15      9        9
+P5         5       7    2   27      22     15       15
+médias: retorno 11.80  espera 6.40  resposta 6.40  trocas de contexto 4
+
+=== SRTF ===
+Gantt: 0 [P1] 4 [P2] 9 [P3] 14 [P4] 20 [P5] 27
+proc chegada duracao prio  fim retorno espera resposta
+P1         0       4    3    4       4      0        0
+P2         2       5    4    9       7      2        2
+P3         3       5    3   14      11      6        6
+P4         5       6    4   20      15      9        9
+P5         5       7    2   27      22     15       15
+médias: retorno 11.80  espera 6.40  resposta 6.40  trocas de contexto 4
+
+=== RR (quantum 3) ===
+Gantt: 0 [P1] 3 [P2] 4 [P3] 5 [P1] 6 [P2] 7 [P4] 8 [P5] 9 [P3] 10 [P2] 11 [P4] 12 [P5] 13 [P3] 14 [P2] 15 [P4] 16 [P5] 17 [P3] 18 [P2] 19 [P4] 20 [P5] 21 [P3] 22 [P4] 23 [P5] 24 [P4] 25 [P5] 27
+proc chegada duracao prio  fim retorno espera resposta
+P1         0       4    3    6       6      0        0
+P2         2       5    4   19      17      1        1
+P3         3       5    3   22      19      1        1
+P4         5       6    4   25      20      2        2
+P5         5       7    2   27      22      3        3
+médias: retorno 16.80  espera 1.40  resposta 1.40  trocas de contexto 23
+
+=== PRIO ===
+Gantt: 0 [P1] 4 [P3] 5 [P5] 12 [P3] 16 [P2] 21 [P4] 27
+proc chegada duracao prio  fim retorno espera resposta
+P1         0       4    3    4       4      0        0
+P2         2       5    4   21      19     14       14
+P3         3       5    3   16      13      1        1
+P4         5       6    4   27      22     16       16
+P5         5       7    2   12       7      0        0
+médias: retorno 13.00  espera 6.20  resposta 6.20  trocas de contexto 5
+
+=== Tabela comparativa ===
+algoritmo   retorno  espera resposta  trocas
+FCFS          11.80    6.40     6.40       4
+SJF           11.80    6.40     6.40       4
+SRTF          11.80    6.40     6.40       4
+RR            16.80    1.40     1.40      23
+PRIO          13.00    6.20     6.20       5

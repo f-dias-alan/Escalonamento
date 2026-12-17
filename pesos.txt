@@ -1,0 +1,13 @@
+2 processos na CPU 0 por 5.0 s
+pid     nice   peso   peso(/proc)  CPU(s)   %medido  %esperado   invol.
+32         0   1024          1024    4.41     88.1%      88.2%      168
+33         9    137           137    0.59     11.9%      11.8%      149
+3 processos na CPU 0 por 5.0 s
+pid     nice   peso   peso(/proc)  CPU(s)   %medido  %esperado   invol.
+35         0   1024          1024    3.95     78.7%      78.9%      272
+36         9    137           137    0.54     10.8%      10.6%      133
+37         9    137           137    0.53     10.5%      10.6%      132
+2 processos na CPU 0 por 5.0 s
+pid     nice   peso   peso(/proc)  CPU(s)   %medido  %esperado   invol.
+38         9    137           137    2.50     50.0%      50.0%      625
+39         9    137           137    2.50     50.0%      50.0%      626
